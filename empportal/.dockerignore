@@ -1,0 +1,9 @@
+target/
+.git/
+.settings/
+.apt_generated/
+.apt_generated_tests/
+.classpath
+.project
+README.md
+HELP.md

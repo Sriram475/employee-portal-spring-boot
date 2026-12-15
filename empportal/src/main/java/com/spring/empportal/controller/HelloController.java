@@ -16,7 +16,7 @@ import com.spring.empportal.model.Employee;
 import com.spring.empportal.repo.EmployeeRepo;
 import com.spring.empportal.service.EmployeeService;
 
-// @CrossOrigin(origins = "http://localhost:3000")
+@CrossOrigin(origins = "${FRONTEND_URL:http://localhost:5173}")
 @RestController
 public class HelloController {
 
